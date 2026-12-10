@@ -1,0 +1,4 @@
+[build]
+  # Clean install first so the build never depends on a stale or committed node_modules
+  command = "npm ci --no-audit --no-fund && npm run build"
+  publish = "dist"
